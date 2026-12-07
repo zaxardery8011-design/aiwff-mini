@@ -1,5 +1,7 @@
 # aiwff-mini
 
+> **完整版請看 [aiwff-runtime](https://github.com/zaxardery8011-design/aiwff-runtime)**（任務佇列、介面、可接 TG 收任務）。這個 repo 是最小版。
+
 **本機設定與記憶檔。你決定，AI 做事。記憶和身分留在你電腦的檔裡。** 有靈魂、有跨對話的記憶、會保護自己不被改壞。
 
 不是聊天機器人包裝，也不是 prompt 集合。它解決的是四件具體的事：
