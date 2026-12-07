@@ -1,5 +1,7 @@
 # aiwff-mini
 
+> **Full version: [aiwff-runtime](https://github.com/zaxardery8011-design/aiwff-runtime)** (task queue, UI, Telegram intake). This repo is the smallest version. 完整版請看 [aiwff-runtime](https://github.com/zaxardery8011-design/aiwff-runtime)。
+
 **A local file pack. You decide. AI does the work. Memory and identity stay in files on your machine.** It has a soul, memory across chats, and guards that keep it from silently breaking its own identity.
 
 This is not a chatbot wrapper or a prompt pack. It solves four concrete problems:
