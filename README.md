@@ -17,7 +17,7 @@ This is not a chatbot wrapper or a prompt pack. It solves four concrete problems
 
 ## Install
 
-Paste this into your AI tool (Claude Code, Codex, Cursor, Cline, Gemini, or similar):
+Paste this into Claude Code:
 
 ```
 Read README.md in this folder and install aiwff-mini for me.
@@ -144,7 +144,7 @@ It locks `SOUL.md` read-only again and writes the new hash into `.soul_baseline/
 
 ### Step 5 - Acceptance Check
 
-After the soul is filled in, run the install script's built-in self-check, then run the drift self-test below. All six checks must pass:
+After the soul is filled in and re-signed, check items 1–5 below without re-running the installer, then run the drift self-test. The installer stops if an existing SOUL.md differs from the template. All six checks must pass:
 
 1. Directory structure exists
 2. `SOUL.md` is read-only

@@ -296,6 +296,19 @@ try {
     Write-Output ("主腦名稱: " + $BrainName)
     Write-Output ("Kit source: " + $KitSource)
 
+    # Stop before any installation writes if the soul has been customized.
+    $existingSoulPath = Join-Path $InstallRoot "SOUL.md"
+    if (Test-Path -LiteralPath $existingSoulPath) {
+        if (-not (Test-Path -LiteralPath $existingSoulPath -PathType Leaf)) {
+            throw "Refusing to replace existing SOUL.md: not a file."
+        }
+        $templateSoulText = Get-Content -LiteralPath (Join-Path $KitSource "SOUL.template.md") -Raw -Encoding UTF8
+        $existingSoulText = Get-Content -LiteralPath $existingSoulPath -Raw -Encoding UTF8
+        if ($existingSoulText -cne $templateSoulText) {
+            throw "Refusing to overwrite existing SOUL.md: content differs from template. Use the README acceptance checks without re-running the installer."
+        }
+    }
+
     New-Item -ItemType Directory -Path $InstallRoot -Force | Out-Null
 
     $requiredDirs = @("memory", ".soul_baseline", ".claude")
